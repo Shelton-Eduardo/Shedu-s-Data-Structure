@@ -19,7 +19,7 @@ namespace Container{
             const char* message;
         public:
             OutOfBoundsException(const char* ms = "Out of Bounds exception occoured") : message(ms) {}
-            const char* what() const override{
+            const char* what() const noexcept override{
                 return message;
             }
     };
@@ -29,7 +29,7 @@ namespace Container{
             const char* message;
         public:
             UnderFlowException(const char* ms = "Underflow exception occoured") : message(ms) {}
-            const char* what() const override{
+            const char* what() const noexcept override{
                 return message;
             }
     };
@@ -39,7 +39,7 @@ namespace Container{
             const char* message;
         public:
             SerializationDeserializationError(const char* ms = "Object can't be serialized or deserialized") : message(ms){}
-            const char* what() const override{
+            const char* what() const noexcept override{
                 return message;
             }
     };
